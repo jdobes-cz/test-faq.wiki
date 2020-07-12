@@ -1,7 +1,7 @@
 # Welcome to the test-faq wiki!
 
 ## FAQ1
-[bla](jdobes-cz/test-faq)
+[bla](FAQ1---Specific)
 
 ## FAQ2
 bla bla
